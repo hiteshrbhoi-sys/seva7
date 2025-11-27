@@ -1,0 +1,19 @@
+{
+  "name": "seva-pwa",
+  "version": "1.0.0",
+  "description": "A Progressive Web App (PWA) for food donation and community support.",
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npx serve .",
+    "build": "echo 'No build step needed — static PWA.'"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
